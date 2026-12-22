@@ -46,8 +46,13 @@ export default defineConfig({
 
 ### roadmap
 [x] Definición de arquitectura y modelado de datos textiles.
-[ ] Implementación del lienzo de píxeles con soporte de simetría y paleta de lanas.
+
+[ ] Implementación del lienzo de píxeles con soporte de simetría y paleta de lanas
+
 [ ] Cálculo diferencial (Urdimbre Complementaria y Peinecillo).
+
 [ ] Vista previa de repetición continua.
+
 [ ] Exportación de ficha técnica imprimible (.png) y respaldo de diseños (.json).
+
 [ ] Biblioteca base de diseños tradicionales mapuche editables.
