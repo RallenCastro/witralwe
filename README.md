@@ -24,11 +24,11 @@ El proyecto se planificó simple por ahora, una SPA (Single Page Application), s
 Se usa React y Typescript como Frontend, con Vite como Builder, Tailwind CSS para los estilos, Se utiliza el <canvas> de HTML5 para el renderizado gráfico y Github pages como Despliegue.
 
 ### Instalación y uso local (desarrollador)
-Clonar el repositorio “git clone https://github.com/RallenCastro/witralwe.git”
+1. Clonar el repositorio “git clone https://github.com/RallenCastro/witralwe.git”
  “cd witralwe”
-Instalar dependencias “npm install”
-Inicializar el servidor “npm run dev”
-Compilar para producción “npm run build”
+2. Instalar dependencias “npm install”
+3. Inicializar el servidor “npm run dev”
+4. Compilar para producción “npm run build”
 			           “npm run deploy”
 
 ### Importante antes del deploy
